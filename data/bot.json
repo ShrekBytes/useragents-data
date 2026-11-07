@@ -1,13 +1,13 @@
 {
   "schema_version": 4,
   "kind": "observed",
-  "generated_at": "2026-10-31T11:42:19.827755+00:00",
+  "generated_at": "2026-11-07T12:28:20.785805+00:00",
   "category": "bot",
   "sources": [
     {
       "name": "useragents.me",
       "status": "failed",
-      "error": "2026-10-25-to-2026-11-01-desktop: expected a JSON list, got dict",
+      "error": "2026-11-01-to-2026-11-08-desktop: expected a JSON list, got dict",
       "collected_at": null,
       "records": 0,
       "by_category": {},
@@ -17,12 +17,12 @@
       "name": "winfuture23",
       "status": "ok",
       "error": null,
-      "collected_at": "2026-10-30T21:51:13.379Z",
+      "collected_at": "2026-11-05T21:51:39.493Z",
       "records": 150,
       "by_category": {
-        "desktop": 71,
-        "mobile": 69,
-        "tablet": 10
+        "desktop": 80,
+        "mobile": 58,
+        "tablet": 12
       },
       "meta": {
         "window": "48h"
@@ -32,7 +32,7 @@
       "name": "crawler-user-agents",
       "status": "ok",
       "error": null,
-      "collected_at": "2026-10-31T11:42:18.785238+00:00",
+      "collected_at": "2026-11-07T12:28:19.100963+00:00",
       "records": 2124,
       "by_category": {
         "bot": 2124
@@ -45,15 +45,15 @@
   "freshness": {
     "manifest": {
       "versions": {
-        "android": 156,
-        "edge_linux": 156,
-        "edge_macos": 156,
-        "edge_windows": 156,
+        "android": 157,
+        "edge_linux": 157,
+        "edge_macos": 157,
+        "edge_windows": 157,
         "firefox": 159,
         "firefox_esr": 153,
-        "linux": 156,
-        "mac": 156,
-        "windows": 156
+        "linux": 157,
+        "mac": 158,
+        "windows": 158
       },
       "errors": []
     },
