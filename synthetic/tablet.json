@@ -1,0 +1,39 @@
+{
+  "schema_version": 4,
+  "kind": "synthetic",
+  "generated_at": "2026-11-14T12:58:29.561936+00:00",
+  "category": "tablet",
+  "generated_from": {
+    "manifest": {
+      "versions": {
+        "android": 158,
+        "edge_linux": 157,
+        "edge_macos": 157,
+        "edge_windows": 157,
+        "firefox": 160,
+        "firefox_esr": 153,
+        "linux": 157,
+        "mac": 158,
+        "windows": 158
+      },
+      "errors": []
+    },
+    "templates": [
+      "chrome-android-tablet"
+    ]
+  },
+  "user_agents": [
+    {
+      "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "kind": "synthetic",
+      "os": "Android",
+      "browser": "Chrome 158",
+      "device": null,
+      "count": null,
+      "percentage": null,
+      "count_source": null,
+      "sources": [],
+      "synthesized_from": "chrome-android-tablet"
+    }
+  ]
+}

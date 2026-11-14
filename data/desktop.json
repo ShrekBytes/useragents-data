@@ -1,13 +1,13 @@
 {
   "schema_version": 4,
   "kind": "observed",
-  "generated_at": "2026-11-07T12:28:20.785805+00:00",
+  "generated_at": "2026-11-14T12:58:29.561936+00:00",
   "category": "desktop",
   "sources": [
     {
       "name": "useragents.me",
       "status": "failed",
-      "error": "2026-11-01-to-2026-11-08-desktop: expected a JSON list, got dict",
+      "error": "2026-11-08-to-2026-11-15-desktop: expected a JSON list, got dict",
       "collected_at": null,
       "records": 0,
       "by_category": {},
@@ -17,12 +17,12 @@
       "name": "winfuture23",
       "status": "ok",
       "error": null,
-      "collected_at": "2026-11-05T21:51:39.493Z",
+      "collected_at": "2026-11-13T21:51:04.042Z",
       "records": 150,
       "by_category": {
-        "desktop": 80,
-        "mobile": 58,
-        "tablet": 12
+        "desktop": 72,
+        "mobile": 69,
+        "tablet": 9
       },
       "meta": {
         "window": "48h"
@@ -32,24 +32,24 @@
       "name": "crawler-user-agents",
       "status": "ok",
       "error": null,
-      "collected_at": "2026-11-07T12:28:19.100963+00:00",
-      "records": 2124,
+      "collected_at": "2026-11-14T12:58:27.839183+00:00",
+      "records": 2125,
       "by_category": {
-        "bot": 2124
+        "bot": 2125
       },
       "meta": {
-        "patterns": 1505
+        "patterns": 1506
       }
     }
   ],
   "freshness": {
     "manifest": {
       "versions": {
-        "android": 157,
+        "android": 158,
         "edge_linux": 157,
         "edge_macos": 157,
         "edge_windows": 157,
-        "firefox": 159,
+        "firefox": 160,
         "firefox_esr": 153,
         "linux": 157,
         "mac": 158,
@@ -59,31 +59,101 @@
     },
     "collection_max_majors": {
       "edge": 158,
-      "opera": 139,
+      "opera": 140,
       "samsung": 31,
-      "chrome_ios": 157,
-      "firefox_ios": 159,
-      "chrome": 158,
-      "firefox": 160,
+      "chrome_ios": 158,
+      "firefox_ios": 160,
+      "chrome": 159,
+      "firefox": 161,
       "safari": 27
     },
     "in_this_file_max_majors": {
       "edge": 158,
-      "opera": 139,
-      "samsung": 30,
+      "opera": 140,
+      "samsung": 31,
       "chrome_ios": null,
       "firefox_ios": null,
-      "chrome": 158,
-      "firefox": 159,
+      "chrome": 159,
+      "firefox": 161,
       "safari": 27
     }
   },
   "user_agents": [
     {
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:161.0) Gecko/20100101 Firefox/161.0",
+      "kind": "observed",
+      "os": "macOS 10 15",
+      "browser": "Firefox 161.0",
+      "device": null,
+      "count": null,
+      "percentage": null,
+      "count_source": null,
+      "sources": [
+        "winfuture23"
+      ],
+      "synthesized_from": null
+    },
+    {
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:160.0) Gecko/20100101 Firefox/160.0",
+      "kind": "observed",
+      "os": "macOS 10 15",
+      "browser": "Firefox 160.0",
+      "device": null,
+      "count": null,
+      "percentage": null,
+      "count_source": null,
+      "sources": [
+        "winfuture23"
+      ],
+      "synthesized_from": null
+    },
+    {
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:160.0) Gecko/20100101 Firefox/160.0",
+      "kind": "observed",
+      "os": "Linux",
+      "browser": "Firefox 160.0",
+      "device": null,
+      "count": null,
+      "percentage": null,
+      "count_source": null,
+      "sources": [
+        "winfuture23"
+      ],
+      "synthesized_from": null
+    },
+    {
+      "user_agent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:160.0) Gecko/20100101 Firefox/160.0",
+      "kind": "observed",
+      "os": "Linux",
+      "browser": "Firefox 160.0",
+      "device": null,
+      "count": null,
+      "percentage": null,
+      "count_source": null,
+      "sources": [
+        "winfuture23"
+      ],
+      "synthesized_from": null
+    },
+    {
       "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:159.0) Gecko/20100101 Firefox/159.0",
       "kind": "observed",
       "os": "macOS 10 15",
       "browser": "Firefox 159.0",
+      "device": null,
+      "count": null,
+      "percentage": null,
+      "count_source": null,
+      "sources": [
+        "winfuture23"
+      ],
+      "synthesized_from": null
+    },
+    {
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "kind": "observed",
+      "os": "Windows NT 10.0",
+      "browser": "Chrome 159.0.0",
       "device": null,
       "count": null,
       "percentage": null,
@@ -112,20 +182,6 @@
       "kind": "observed",
       "os": "Linux",
       "browser": "Firefox 159.0",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
-      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:158.0) Gecko/20100101 Firefox/158.0",
-      "kind": "observed",
-      "os": "macOS 10 15",
-      "browser": "Firefox 158.0",
       "device": null,
       "count": null,
       "percentage": null,
@@ -206,6 +262,20 @@
       "synthesized_from": null
     },
     {
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0",
+      "kind": "observed",
+      "os": "macOS 10 15 7",
+      "browser": "Edge 157.0.0",
+      "device": null,
+      "count": null,
+      "percentage": null,
+      "count_source": null,
+      "sources": [
+        "winfuture23"
+      ],
+      "synthesized_from": null
+    },
+    {
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
       "kind": "observed",
       "os": "Windows NT 10.0",
@@ -234,10 +304,10 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.4341.42",
       "kind": "observed",
       "os": "Linux",
-      "browser": "Chrome 157.0.0",
+      "browser": "Edge 157.0.4341",
       "device": null,
       "count": null,
       "percentage": null,
@@ -276,20 +346,6 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 Edg/156.0.0.0",
-      "kind": "observed",
-      "os": "macOS 10 15 7",
-      "browser": "Edge 156.0.0",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
       "kind": "observed",
       "os": "Windows NT 10.0",
@@ -318,52 +374,10 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 Edg/156.0.0.0",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
       "kind": "observed",
       "os": "Linux",
-      "browser": "Edge 156.0.0",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
-      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 Edg/156.0.4314.43",
-      "kind": "observed",
-      "os": "Linux",
-      "browser": "Edge 156.0.4314",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
-      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 Edg/156.0.4314.56",
-      "kind": "observed",
-      "os": "Linux",
-      "browser": "Edge 156.0.4314",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
-      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
-      "kind": "observed",
-      "os": "macOS 10 15 7",
-      "browser": "Chrome 155.0.0",
+      "browser": "Chrome 156.0.0",
       "device": null,
       "count": null,
       "percentage": null,
@@ -388,66 +402,10 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:155.0) Gecko/20100101 Firefox/155.0",
-      "kind": "observed",
-      "os": "Windows NT 10.0",
-      "browser": "Firefox 155.0",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
       "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
       "kind": "observed",
       "os": "Linux",
       "browser": "Chrome 155.0.0",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
-      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
-      "kind": "observed",
-      "os": "macOS 10 15 7",
-      "browser": "Chrome 154.0.0",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
-      "kind": "observed",
-      "os": "Windows NT 10.0",
-      "browser": "Chrome 154.0.0",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 Avast/154.0.0.0",
-      "kind": "observed",
-      "os": "Windows NT 10.0",
-      "browser": "Chrome 154.0.0",
       "device": null,
       "count": null,
       "percentage": null,
@@ -486,6 +444,20 @@
       "synthesized_from": null
     },
     {
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:153.0) Gecko/20100101 Firefox/153.0",
+      "kind": "observed",
+      "os": "macOS 10 15",
+      "browser": "Firefox 153.0",
+      "device": null,
+      "count": null,
+      "percentage": null,
+      "count_source": null,
+      "sources": [
+        "winfuture23"
+      ],
+      "synthesized_from": null
+    },
+    {
       "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
       "kind": "observed",
       "os": "macOS 10 15 7",
@@ -500,10 +472,10 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36 Edg/153.0.0.0",
       "kind": "observed",
       "os": "Windows NT 10.0",
-      "browser": "Chrome 153.0.0",
+      "browser": "Edge 153.0.0",
       "device": null,
       "count": null,
       "percentage": null,
@@ -528,20 +500,6 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-      "kind": "observed",
-      "os": "Linux",
-      "browser": "Chrome 153.0.0",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
       "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0",
       "kind": "observed",
       "os": "Linux",
@@ -556,10 +514,10 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0",
       "kind": "observed",
       "os": "Windows NT 10.0",
-      "browser": "Chrome 152.0.0",
+      "browser": "Edge 152.0.0",
       "device": null,
       "count": null,
       "percentage": null,
@@ -612,37 +570,9 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
       "kind": "observed",
-      "os": "Windows NT 10.0",
-      "browser": "Edge 151.0.0",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
-      "kind": "observed",
-      "os": "Windows NT 10.0",
-      "browser": "Chrome 150.0.0",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
-      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
-      "kind": "observed",
-      "os": "Linux",
+      "os": "macOS 10 15 7",
       "browser": "Chrome 150.0.0",
       "device": null,
       "count": null,
@@ -657,20 +587,6 @@
       "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
       "kind": "observed",
       "os": "macOS 10 15 7",
-      "browser": "Chrome 149.0.0",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-      "kind": "observed",
-      "os": "Windows NT 10.0",
       "browser": "Chrome 149.0.0",
       "device": null,
       "count": null,
@@ -752,10 +668,10 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
       "kind": "observed",
       "os": "Windows NT 10.0",
-      "browser": "Chrome 143.0.0",
+      "browser": "Chrome 142.0.0",
       "device": null,
       "count": null,
       "percentage": null,
@@ -766,10 +682,24 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
       "kind": "observed",
       "os": "Windows NT 10.0",
-      "browser": "Chrome 142.0.0",
+      "browser": "Chrome 141.0.0",
+      "device": null,
+      "count": null,
+      "percentage": null,
+      "count_source": null,
+      "sources": [
+        "winfuture23"
+      ],
+      "synthesized_from": null
+    },
+    {
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 OPR/140.0.0.0",
+      "kind": "observed",
+      "os": "Windows NT 10.0",
+      "browser": "Opera 140.0.0",
       "device": null,
       "count": null,
       "percentage": null,
@@ -794,10 +724,10 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 OPR/140.0.0.0",
       "kind": "observed",
       "os": "Linux",
-      "browser": "Chrome 140.0.0",
+      "browser": "Opera 140.0.0",
       "device": null,
       "count": null,
       "percentage": null,
@@ -878,6 +808,20 @@
       "synthesized_from": null
     },
     {
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+      "kind": "observed",
+      "os": "macOS 10 15 7",
+      "browser": "Chrome 137.0.0",
+      "device": null,
+      "count": null,
+      "percentage": null,
+      "count_source": null,
+      "sources": [
+        "winfuture23"
+      ],
+      "synthesized_from": null
+    },
+    {
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
       "kind": "observed",
       "os": "Windows NT 10.0",
@@ -892,38 +836,10 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36 OPR/137.0.0.0",
-      "kind": "observed",
-      "os": "Windows NT 10.0",
-      "browser": "Opera 137.0.0",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
       "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
       "kind": "observed",
       "os": "Linux",
       "browser": "Chrome 137.0.0",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 OPR/136.0.0.0",
-      "kind": "observed",
-      "os": "Windows NT 10.0",
-      "browser": "Opera 136.0.0",
       "device": null,
       "count": null,
       "percentage": null,
@@ -990,10 +906,10 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.140",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/31.0 Chrome/148.0.0.0 Safari/537.36",
       "kind": "observed",
-      "os": "Windows NT 6.1",
-      "browser": "Edge 109.0.1518",
+      "os": "Linux",
+      "browser": "Samsung Internet Browser 31.0",
       "device": null,
       "count": null,
       "percentage": null,
@@ -1162,34 +1078,6 @@
       "kind": "observed",
       "os": "macOS",
       "browser": "Safari 17.14",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
-      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6.2 Safari/605.1.15",
-      "kind": "observed",
-      "os": "macOS",
-      "browser": "Safari 16.6.2",
-      "device": null,
-      "count": null,
-      "percentage": null,
-      "count_source": null,
-      "sources": [
-        "winfuture23"
-      ],
-      "synthesized_from": null
-    },
-    {
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Thunderbird/153.6.0",
-      "kind": "observed",
-      "os": "Windows NT 10.0",
-      "browser": "Thunderbird 153.6.0",
       "device": null,
       "count": null,
       "percentage": null,
