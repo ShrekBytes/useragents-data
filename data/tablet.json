@@ -1,13 +1,13 @@
 {
   "schema_version": 4,
   "kind": "observed",
-  "generated_at": "2026-11-14T12:58:29.561936+00:00",
+  "generated_at": "2026-11-21T14:13:29.216647+00:00",
   "category": "tablet",
   "sources": [
     {
       "name": "useragents.me",
       "status": "failed",
-      "error": "2026-11-08-to-2026-11-15-desktop: expected a JSON list, got dict",
+      "error": "2026-11-15-to-2026-11-22-desktop: expected a JSON list, got dict",
       "collected_at": null,
       "records": 0,
       "by_category": {},
@@ -17,12 +17,12 @@
       "name": "winfuture23",
       "status": "ok",
       "error": null,
-      "collected_at": "2026-11-13T21:51:04.042Z",
+      "collected_at": "2026-11-19T21:51:11.487Z",
       "records": 150,
       "by_category": {
-        "desktop": 72,
-        "mobile": 69,
-        "tablet": 9
+        "desktop": 73,
+        "mobile": 64,
+        "tablet": 13
       },
       "meta": {
         "window": "48h"
@@ -32,7 +32,7 @@
       "name": "crawler-user-agents",
       "status": "ok",
       "error": null,
-      "collected_at": "2026-11-14T12:58:27.839183+00:00",
+      "collected_at": "2026-11-21T14:13:27.295647+00:00",
       "records": 2125,
       "by_category": {
         "bot": 2125
@@ -45,15 +45,15 @@
   "freshness": {
     "manifest": {
       "versions": {
-        "android": 158,
-        "edge_linux": 157,
-        "edge_macos": 157,
-        "edge_windows": 157,
+        "android": 159,
+        "edge_linux": 158,
+        "edge_macos": 158,
+        "edge_windows": 158,
         "firefox": 160,
         "firefox_esr": 153,
-        "linux": 157,
-        "mac": 158,
-        "windows": 158
+        "linux": 158,
+        "mac": 159,
+        "windows": 159
       },
       "errors": []
     },
@@ -69,16 +69,44 @@
     },
     "in_this_file_max_majors": {
       "edge": null,
-      "opera": 103,
-      "samsung": 30,
-      "chrome_ios": 157,
+      "opera": 104,
+      "samsung": 31,
+      "chrome_ios": 158,
       "firefox_ios": null,
-      "chrome": 157,
+      "chrome": 158,
       "firefox": null,
       "safari": 27
     }
   },
   "user_agents": [
+    {
+      "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "kind": "observed",
+      "os": "Android 10",
+      "browser": "Chrome 158.0.0",
+      "device": null,
+      "count": null,
+      "percentage": null,
+      "count_source": null,
+      "sources": [
+        "winfuture23"
+      ],
+      "synthesized_from": null
+    },
+    {
+      "user_agent": "Mozilla/5.0 (iPad; CPU OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.35 Mobile/15E148 Safari/604.1",
+      "kind": "observed",
+      "os": "iOS 27 2 1",
+      "browser": "Chrome 158.0.8127",
+      "device": null,
+      "count": null,
+      "percentage": null,
+      "count_source": null,
+      "sources": [
+        "winfuture23"
+      ],
+      "synthesized_from": null
+    },
     {
       "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
       "kind": "observed",
@@ -94,9 +122,23 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (iPad; CPU OS 27_2_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/157.0.8103.37 Mobile/15E148 Safari/604.1",
+      "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 EdgA/157.0.0.0",
       "kind": "observed",
-      "os": "iOS 27 2 0",
+      "os": "Android 10",
+      "browser": "Edge 157.0.0",
+      "device": null,
+      "count": null,
+      "percentage": null,
+      "count_source": null,
+      "sources": [
+        "winfuture23"
+      ],
+      "synthesized_from": null
+    },
+    {
+      "user_agent": "Mozilla/5.0 (iPad; CPU OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/157.0.8103.37 Mobile/15E148 Safari/604.1",
+      "kind": "observed",
+      "os": "iOS 27 2 1",
       "browser": "Chrome 157.0.8103",
       "device": null,
       "count": null,
@@ -136,6 +178,20 @@
       "synthesized_from": null
     },
     {
+      "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 OPR/104.0.0.0",
+      "kind": "observed",
+      "os": "Android 10",
+      "browser": "Opera 104.0.0",
+      "device": null,
+      "count": null,
+      "percentage": null,
+      "count_source": null,
+      "sources": [
+        "winfuture23"
+      ],
+      "synthesized_from": null
+    },
+    {
       "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/103.0.0.0",
       "kind": "observed",
       "os": "Android 10",
@@ -150,10 +206,10 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/30.0 Chrome/143.0.0.0 Safari/537.36",
+      "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/31.0 Chrome/148.0.0.0 Safari/537.36",
       "kind": "observed",
       "os": "Android 10",
-      "browser": "Samsung Internet Browser 30.0",
+      "browser": "Samsung Internet Browser 31.0",
       "device": null,
       "count": null,
       "percentage": null,
@@ -192,10 +248,10 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (iPad; CPU OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/446.3.1011462875 Mobile/15E148 Safari/604.1",
+      "user_agent": "Mozilla/5.0 (iPad; CPU OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/447.9.1016606130 Mobile/15E148 Safari/604.1",
       "kind": "observed",
       "os": "iOS 27 2 1",
-      "browser": "Google Search App 446.3.1011462875",
+      "browser": "Google Search App 447.9.1016606130",
       "device": null,
       "count": null,
       "percentage": null,

@@ -1,14 +1,6 @@
 {
   "runs": [
     {
-      "generated_at": "2026-09-29T17:20:11.168281+00:00",
-      "sources": {
-        "useragents.me": 126,
-        "winfuture23": 150,
-        "crawler-user-agents": 2120
-      }
-    },
-    {
       "generated_at": "2026-09-29T21:18:15.771324+00:00",
       "sources": {
         "useragents.me": 126,
@@ -53,6 +45,13 @@
     },
     {
       "generated_at": "2026-11-14T12:58:29.561936+00:00",
+      "sources": {
+        "winfuture23": 150,
+        "crawler-user-agents": 2125
+      }
+    },
+    {
+      "generated_at": "2026-11-21T14:13:29.216647+00:00",
       "sources": {
         "winfuture23": 150,
         "crawler-user-agents": 2125
