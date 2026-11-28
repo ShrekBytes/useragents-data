@@ -1,13 +1,13 @@
 {
   "schema_version": 4,
   "kind": "observed",
-  "generated_at": "2026-11-21T14:13:29.216647+00:00",
+  "generated_at": "2026-11-28T15:03:21.174361+00:00",
   "category": "bot",
   "sources": [
     {
       "name": "useragents.me",
       "status": "failed",
-      "error": "2026-11-15-to-2026-11-22-desktop: expected a JSON list, got dict",
+      "error": "2026-11-22-to-2026-11-29-desktop: expected a JSON list, got dict",
       "collected_at": null,
       "records": 0,
       "by_category": {},
@@ -17,12 +17,12 @@
       "name": "winfuture23",
       "status": "ok",
       "error": null,
-      "collected_at": "2026-11-19T21:51:11.487Z",
+      "collected_at": "2026-11-27T21:51:04.299Z",
       "records": 150,
       "by_category": {
-        "desktop": 73,
-        "mobile": 64,
-        "tablet": 13
+        "desktop": 69,
+        "mobile": 69,
+        "tablet": 12
       },
       "meta": {
         "window": "48h"
@@ -32,13 +32,13 @@
       "name": "crawler-user-agents",
       "status": "ok",
       "error": null,
-      "collected_at": "2026-11-21T14:13:27.295647+00:00",
-      "records": 2125,
+      "collected_at": "2026-11-28T15:03:19.304295+00:00",
+      "records": 2142,
       "by_category": {
-        "bot": 2125
+        "bot": 2142
       },
       "meta": {
-        "patterns": 1506
+        "patterns": 1519
       }
     }
   ],
@@ -49,7 +49,7 @@
         "edge_linux": 158,
         "edge_macos": 158,
         "edge_windows": 158,
-        "firefox": 160,
+        "firefox": 161,
         "firefox_esr": 153,
         "linux": 158,
         "mac": 159,
@@ -59,11 +59,11 @@
     },
     "collection_max_majors": {
       "edge": 158,
-      "opera": 140,
+      "opera": 141,
       "samsung": 31,
       "chrome_ios": 158,
-      "firefox_ios": 160,
-      "chrome": 159,
+      "firefox_ios": 161,
+      "chrome": 160,
       "firefox": 161,
       "safari": 27
     },
@@ -73,14 +73,14 @@
       "samsung": null,
       "chrome_ios": null,
       "firefox_ios": null,
-      "chrome": 146,
+      "chrome": 157,
       "firefox": 129,
       "safari": null
     }
   },
   "user_agents": [
     {
-      "user_agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10 Pro XL Build/CP1A.260305.018; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.174 Mobile Safari/537.36 MetaIAB Facebook",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 AIManagedAgents-Agent/1.0 (+https://agents.needmomentum.com/)",
       "kind": "observed",
       "os": null,
       "browser": null,
@@ -94,7 +94,7 @@
       "synthesized_from": null
     },
     {
-      "user_agent": "Mozilla/5.0 (Linux; Android 15; CPH2557 Build/AP3A.240617.008; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/142.0.7444.142 Mobile Safari/537.36 Instagram 406.0.0.58.159 Android (35/15; 480dpi; 1080x2400; OPPO; CPH2557; OP573DL1; mt6833; en_MY; 822918295; IABMV/1) NV/1",
+      "user_agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10 Pro XL Build/CP1A.260305.018; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.174 Mobile Safari/537.36 MetaIAB Facebook",
       "kind": "observed",
       "os": null,
       "browser": null,

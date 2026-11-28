@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "kind": "synthetic",
-  "generated_at": "2026-11-21T14:13:29.216647+00:00",
+  "generated_at": "2026-11-28T15:03:21.174361+00:00",
   "category": "tablet",
   "generated_from": {
     "manifest": {
@@ -10,7 +10,7 @@
         "edge_linux": 158,
         "edge_macos": 158,
         "edge_windows": 158,
-        "firefox": 160,
+        "firefox": 161,
         "firefox_esr": 153,
         "linux": 158,
         "mac": 159,
